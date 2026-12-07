@@ -17,7 +17,7 @@
 #include "rtspvideocapturer.h"
 
 RTSPVideoCapturer::RTSPVideoCapturer(const std::string & uri, const std::map<std::string,std::string> & opts, std::unique_ptr<webrtc::VideoDecoderFactory>& videoDecoderFactory) 
-	: LiveVideoSource(uri, opts, videoDecoderFactory, false)
+	: LiveVideoSource(uri, opts, videoDecoderFactory)
 {
 	RTC_LOG(LS_INFO) << "RTSPVideoCapturer " << uri ;
 
